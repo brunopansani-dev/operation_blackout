@@ -1,0 +1,53 @@
+OPERATION: BLACKOUT
+FPS tático em Porto Cinzento
+
+COMO JOGAR
+1. Extraia a pasta do zip.
+2. Abra OPERATION-BLACKOUT.html no Chrome, Edge ou Firefox (versão atual), num computador com teclado e mouse.
+3. Clique no menu para liberar o som. Dentro da partida, clique na tela para capturar o mouse. Esc pausa.
+
+Não precisa instalar nada. A internet só é usada para baixar a fonte dos textos; sem ela, o jogo usa uma fonte do sistema.
+
+MODOS
+- Campanha: três missões ligadas (Apagão, Sinal Fantasma, Hora Zero), com cenas, rádio, objetivos, checkpoints e um chefe.
+- Partida 4 x 4: Busca e Destruição, Team Deathmatch e Dominação. Você e três aliados contra quatro inimigos, todos bots.
+- Treinamento: estande de tiro, percurso tático, armaria livre e parceiros de treino.
+
+CONTROLES (podem ser trocados em Configurações > Controles)
+W A S D ............ andar
+Shift .............. correr
+Espaço ............. pular
+C .................. agachar (correndo: deslizar)
+Q / E .............. inclinar
+Clique esquerdo .... atirar / golpear
+Clique direito ..... mirar
+R .................. recarregar
+1 / 2 / 3, roda .... trocar de arma
+V .................. golpe de faca
+G .................. lançar granada
+T .................. trocar o tipo de granada
+X .................. usar kit médico
+F .................. interagir / plantar / desarmar
+I .................. inspecionar a arma
+B .................. loja de armas
+Enter .............. começar (na fase de compra)
+Tab ................ placar
+H .................. chamar ou dispensar bots (só no treinamento)
+Esc ................ pausar
+
+SE O JOGO ESTIVER LENTO
+Configurações > Vídeo: qualidade Baixa, sombras e brilho desligados, resolução de renderização menor.
+Confira também se a aceleração de hardware do navegador está ativada.
+
+LIMITES DESTA VERSÃO
+- Não há multiplayer online. Isso exige um servidor; as partidas 4 x 4 são contra bots.
+- Gráficos, armas, personagens, sons e música são gerados por código. O visual é estilizado, não fotorrealista.
+- As vozes do rádio usam a voz do próprio sistema e variam de um computador para outro.
+
+CÓDIGO-FONTE (pasta "codigo")
+Para recompilar, com Node.js instalado:
+  npm install
+  npm run build
+O resultado aparece em codigo/dist.
+
+O jogo usa a biblioteca Three.js (licença MIT).

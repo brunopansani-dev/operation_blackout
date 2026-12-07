@@ -1,0 +1,13 @@
+{
+  "name": "blackout",
+  "version": "1.0.0",
+  "description": "OPERATION: BLACKOUT, FPS tático em Three.js",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.24.0",
+    "three": "^0.170.0"
+  },
+  "private": true
+}
